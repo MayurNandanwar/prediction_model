@@ -1,0 +1,11 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+mlruns/
+mlflow.db
+WineQT.csv
+tree.txt
+Dockerfile
+.dockerignore

@@ -1,0 +1,5 @@
+include README.md
+recursive-include trained_model *.pkl
+prune mlruns
+exclude mlflow.db WineQT.csv 
+global-exclude __pycache__ *.py[cod]
